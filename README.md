@@ -1,1 +1,2 @@
-design hesgiig oruulav 
+tuhai tovchiig oruulsn
+
