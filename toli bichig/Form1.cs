@@ -17,7 +17,11 @@ namespace toli_bichig
         public Form1()
         {
             InitializeComponent();
-            string dbPath = Path.Combine(Application.StartupPath, "words.db");
+            string folder = Path.Combine(
+    Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),
+    "TolBichig");
+            Directory.CreateDirectory(folder);
+            string dbPath = Path.Combine(folder, "words.db");
             connStr = $"Data Source={dbPath}";
             BuildUI();
             InitDb();
